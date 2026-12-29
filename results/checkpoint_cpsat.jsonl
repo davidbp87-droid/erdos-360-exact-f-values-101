@@ -1,0 +1,342 @@
+{"n": 3, "r": 1, "status": "INFEASIBLE", "seconds": 0.007, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 3, "r": 2, "status": "OPTIMAL", "seconds": 0.084, "witness": [0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 4, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 4, "r": 2, "status": "OPTIMAL", "seconds": 0.007, "witness": [0, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 5, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 5, "r": 2, "status": "OPTIMAL", "seconds": 0.011, "witness": [0, 1, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 6, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 6, "r": 2, "status": "OPTIMAL", "seconds": 0.009, "witness": [0, 1, 0, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 7, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 7, "r": 2, "status": "OPTIMAL", "seconds": 0.078, "witness": [0, 1, 0, 1, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 8, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 8, "r": 2, "status": "OPTIMAL", "seconds": 0.02, "witness": [0, 1, 1, 0, 0, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 9, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 9, "r": 2, "status": "OPTIMAL", "seconds": 0.078, "witness": [0, 1, 1, 0, 1, 0, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 10, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 10, "r": 2, "status": "OPTIMAL", "seconds": 0.014, "witness": [0, 1, 1, 1, 0, 0, 0, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 11, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 11, "r": 2, "status": "OPTIMAL", "seconds": 0.075, "witness": [0, 1, 0, 0, 0, 1, 1, 1, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 12, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 12, "r": 2, "status": "INFEASIBLE", "seconds": 0.005, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 12, "r": 3, "status": "OPTIMAL", "seconds": 0.093, "witness": [0, 1, 2, 1, 1, 0, 0, 0, 0, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 13, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 13, "r": 2, "status": "INFEASIBLE", "seconds": 0.012, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 13, "r": 3, "status": "OPTIMAL", "seconds": 0.104, "witness": [0, 1, 2, 2, 0, 0, 1, 1, 0, 1, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 14, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 14, "r": 2, "status": "INFEASIBLE", "seconds": 0.005, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 14, "r": 3, "status": "OPTIMAL", "seconds": 0.013, "witness": [0, 0, 1, 2, 0, 1, 1, 2, 1, 0, 2, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 15, "r": 1, "status": "INFEASIBLE", "seconds": 0.003, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 15, "r": 2, "status": "INFEASIBLE", "seconds": 0.007, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 15, "r": 3, "status": "OPTIMAL", "seconds": 0.1, "witness": [0, 1, 2, 2, 1, 2, 1, 0, 1, 2, 1, 1, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 16, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 16, "r": 2, "status": "INFEASIBLE", "seconds": 0.006, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 16, "r": 3, "status": "OPTIMAL", "seconds": 0.102, "witness": [0, 1, 1, 2, 0, 0, 2, 1, 1, 2, 2, 1, 2, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 17, "r": 1, "status": "INFEASIBLE", "seconds": 0.003, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 17, "r": 2, "status": "INFEASIBLE", "seconds": 0.011, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 17, "r": 3, "status": "OPTIMAL", "seconds": 0.101, "witness": [0, 1, 2, 2, 2, 1, 2, 1, 0, 1, 0, 0, 1, 1, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 18, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 18, "r": 2, "status": "INFEASIBLE", "seconds": 0.012, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 18, "r": 3, "status": "OPTIMAL", "seconds": 0.174, "witness": [0, 1, 2, 2, 1, 2, 1, 1, 0, 0, 0, 0, 0, 0, 1, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 19, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 19, "r": 2, "status": "INFEASIBLE", "seconds": 0.008, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 19, "r": 3, "status": "OPTIMAL", "seconds": 0.106, "witness": [0, 1, 2, 1, 2, 2, 2, 1, 0, 1, 0, 0, 0, 0, 2, 0, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 20, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 20, "r": 2, "status": "INFEASIBLE", "seconds": 0.077, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 20, "r": 3, "status": "OPTIMAL", "seconds": 0.176, "witness": [0, 1, 2, 1, 0, 0, 1, 1, 2, 0, 0, 0, 2, 2, 1, 2, 1, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 21, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 21, "r": 2, "status": "INFEASIBLE", "seconds": 0.007, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 21, "r": 3, "status": "OPTIMAL", "seconds": 0.172, "witness": [0, 1, 2, 2, 0, 1, 1, 0, 1, 0, 2, 2, 2, 0, 2, 1, 0, 0, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 22, "r": 1, "status": "INFEASIBLE", "seconds": 0.0, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 22, "r": 2, "status": "INFEASIBLE", "seconds": 0.081, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 22, "r": 3, "status": "OPTIMAL", "seconds": 0.19, "witness": [0, 1, 2, 2, 1, 2, 2, 0, 0, 2, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 23, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 23, "r": 2, "status": "INFEASIBLE", "seconds": 0.076, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 23, "r": 3, "status": "OPTIMAL", "seconds": 0.195, "witness": [0, 1, 2, 0, 1, 2, 0, 2, 0, 1, 2, 1, 2, 1, 1, 2, 0, 2, 1, 1, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 24, "r": 1, "status": "INFEASIBLE", "seconds": 0.003, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 24, "r": 2, "status": "INFEASIBLE", "seconds": 0.086, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 24, "r": 3, "status": "OPTIMAL", "seconds": 0.219, "witness": [0, 1, 2, 1, 2, 2, 0, 2, 0, 1, 1, 2, 0, 2, 1, 1, 1, 0, 0, 0, 1, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 25, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 25, "r": 2, "status": "INFEASIBLE", "seconds": 0.023, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 25, "r": 3, "status": "OPTIMAL", "seconds": 0.226, "witness": [0, 1, 1, 2, 0, 2, 2, 0, 2, 0, 2, 1, 0, 1, 1, 1, 2, 1, 1, 2, 0, 0, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 26, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 26, "r": 2, "status": "INFEASIBLE", "seconds": 0.024, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 26, "r": 3, "status": "OPTIMAL", "seconds": 0.301, "witness": [0, 1, 1, 1, 2, 2, 0, 0, 0, 2, 1, 2, 0, 0, 0, 1, 2, 1, 2, 0, 0, 0, 2, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 27, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 27, "r": 2, "status": "INFEASIBLE", "seconds": 0.096, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 27, "r": 3, "status": "OPTIMAL", "seconds": 0.292, "witness": [0, 1, 0, 1, 2, 2, 1, 1, 2, 2, 1, 0, 0, 2, 2, 0, 0, 0, 2, 2, 0, 0, 2, 2, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 28, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 28, "r": 2, "status": "INFEASIBLE", "seconds": 0.098, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 28, "r": 3, "status": "OPTIMAL", "seconds": 0.292, "witness": [0, 1, 0, 0, 0, 2, 1, 2, 1, 0, 1, 2, 1, 1, 2, 1, 2, 2, 2, 1, 2, 1, 2, 1, 2, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 29, "r": 1, "status": "INFEASIBLE", "seconds": 0.005, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 29, "r": 2, "status": "INFEASIBLE", "seconds": 0.1, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 29, "r": 3, "status": "OPTIMAL", "seconds": 0.396, "witness": [0, 1, 0, 0, 0, 2, 2, 2, 1, 1, 2, 1, 2, 1, 0, 1, 2, 0, 2, 2, 1, 1, 1, 1, 1, 1, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 30, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 30, "r": 2, "status": "INFEASIBLE", "seconds": 0.098, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 30, "r": 3, "status": "OPTIMAL", "seconds": 0.473, "witness": [0, 1, 2, 0, 2, 0, 1, 2, 2, 1, 2, 2, 0, 0, 1, 1, 1, 0, 1, 2, 0, 0, 2, 2, 1, 1, 0, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 31, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 31, "r": 2, "status": "INFEASIBLE", "seconds": 0.023, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 31, "r": 3, "status": "OPTIMAL", "seconds": 0.491, "witness": [0, 1, 0, 0, 0, 2, 2, 1, 0, 1, 0, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 1, 1, 1, 1, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 32, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 32, "r": 2, "status": "INFEASIBLE", "seconds": 0.105, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 32, "r": 3, "status": "OPTIMAL", "seconds": 0.691, "witness": [0, 1, 1, 1, 1, 2, 2, 2, 2, 0, 0, 0, 2, 2, 1, 1, 0, 0, 1, 2, 2, 2, 0, 0, 0, 0, 0, 0, 2, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 33, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 33, "r": 2, "status": "INFEASIBLE", "seconds": 0.1, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 33, "r": 3, "status": "OPTIMAL", "seconds": 0.516, "witness": [0, 0, 1, 2, 2, 0, 0, 1, 2, 0, 0, 1, 2, 2, 1, 1, 2, 2, 1, 1, 2, 2, 1, 1, 2, 1, 2, 1, 1, 2, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 34, "r": 1, "status": "INFEASIBLE", "seconds": 0.006, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 34, "r": 2, "status": "INFEASIBLE", "seconds": 0.134, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 34, "r": 3, "status": "OPTIMAL", "seconds": 0.765, "witness": [0, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 2, 0, 2, 0, 0, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 35, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 35, "r": 2, "status": "INFEASIBLE", "seconds": 0.09, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 35, "r": 3, "status": "OPTIMAL", "seconds": 0.606, "witness": [0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 1, 0, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 36, "r": 1, "status": "INFEASIBLE", "seconds": 0.003, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 36, "r": 2, "status": "INFEASIBLE", "seconds": 0.113, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 36, "r": 3, "status": "OPTIMAL", "seconds": 0.614, "witness": [0, 0, 0, 1, 0, 0, 0, 2, 0, 2, 1, 1, 2, 2, 1, 1, 2, 1, 1, 2, 2, 1, 1, 2, 2, 1, 1, 1, 2, 1, 1, 2, 2, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 37, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 37, "r": 2, "status": "INFEASIBLE", "seconds": 0.186, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 37, "r": 3, "status": "OPTIMAL", "seconds": 0.516, "witness": [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 2, 1, 1, 1, 1, 2, 1, 2, 2, 2, 2, 1, 1, 1, 2, 2, 2, 2, 1, 1, 1, 2, 1, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 38, "r": 1, "status": "INFEASIBLE", "seconds": 0.068, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 38, "r": 2, "status": "INFEASIBLE", "seconds": 0.175, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 38, "r": 3, "status": "OPTIMAL", "seconds": 0.733, "witness": [0, 1, 0, 2, 0, 0, 0, 0, 2, 0, 2, 1, 2, 1, 2, 1, 2, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 2, 1, 1, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 39, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 39, "r": 2, "status": "INFEASIBLE", "seconds": 0.186, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 39, "r": 3, "status": "OPTIMAL", "seconds": 0.681, "witness": [0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 1, 1, 2, 1, 1, 1, 1, 1, 2, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 40, "r": 1, "status": "INFEASIBLE", "seconds": 0.008, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 40, "r": 2, "status": "INFEASIBLE", "seconds": 0.099, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 40, "r": 3, "status": "OPTIMAL", "seconds": 1.023, "witness": [0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 0, 1, 2, 2, 2, 1, 1, 1, 2, 2, 1, 2, 2, 2, 1, 1, 1, 2, 2, 1, 2, 2, 2, 2, 2, 2, 1, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 41, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 41, "r": 2, "status": "INFEASIBLE", "seconds": 0.097, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 41, "r": 3, "status": "OPTIMAL", "seconds": 0.415, "witness": [0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 1, 2, 0, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 1, 1, 2, 1, 1, 1, 2, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 42, "r": 1, "status": "INFEASIBLE", "seconds": 0.004, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 42, "r": 2, "status": "INFEASIBLE", "seconds": 0.099, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 42, "r": 3, "status": "INFEASIBLE", "seconds": 1.294, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 42, "r": 4, "status": "OPTIMAL", "seconds": 0.314, "witness": [0, 1, 1, 2, 0, 2, 3, 0, 3, 3, 0, 2, 3, 3, 0, 2, 3, 2, 1, 0, 2, 1, 2, 3, 2, 1, 2, 1, 1, 1, 3, 1, 2, 3, 0, 1, 3, 3, 3, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 43, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 43, "r": 2, "status": "INFEASIBLE", "seconds": 0.024, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 43, "r": 3, "status": "OPTIMAL", "seconds": 0.49, "witness": [0, 1, 0, 1, 0, 0, 0, 2, 0, 2, 0, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 1, 1, 2, 1, 2, 2, 1, 2, 1, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 44, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 44, "r": 2, "status": "INFEASIBLE", "seconds": 0.088, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 44, "r": 3, "status": "INFEASIBLE", "seconds": 1.693, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 44, "r": 4, "status": "OPTIMAL", "seconds": 0.403, "witness": [0, 1, 1, 0, 2, 2, 3, 3, 0, 3, 3, 0, 1, 3, 1, 0, 3, 2, 2, 0, 3, 2, 2, 2, 0, 0, 2, 2, 0, 1, 3, 3, 1, 1, 3, 2, 2, 3, 3, 1, 2, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 45, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 45, "r": 2, "status": "INFEASIBLE", "seconds": 0.024, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 45, "r": 3, "status": "INFEASIBLE", "seconds": 0.928, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 45, "r": 4, "status": "OPTIMAL", "seconds": 0.481, "witness": [0, 1, 2, 2, 3, 2, 3, 3, 1, 0, 0, 0, 3, 3, 3, 1, 1, 0, 0, 0, 1, 2, 1, 2, 2, 2, 2, 3, 2, 1, 2, 1, 1, 2, 1, 0, 2, 1, 0, 0, 0, 0, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 46, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 46, "r": 2, "status": "INFEASIBLE", "seconds": 0.088, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 46, "r": 3, "status": "INFEASIBLE", "seconds": 1.431, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 46, "r": 4, "status": "OPTIMAL", "seconds": 0.422, "witness": [0, 1, 2, 3, 2, 2, 3, 0, 2, 3, 1, 3, 1, 1, 0, 0, 0, 1, 3, 2, 3, 2, 1, 0, 2, 0, 0, 3, 1, 2, 3, 0, 0, 0, 0, 0, 1, 3, 0, 0, 0, 0, 3, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 47, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 47, "r": 2, "status": "INFEASIBLE", "seconds": 0.092, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 47, "r": 3, "status": "OPTIMAL", "seconds": 1.009, "witness": [0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 1, 1, 1, 1, 2, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 48, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 48, "r": 2, "status": "INFEASIBLE", "seconds": 0.188, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 48, "r": 3, "status": "INFEASIBLE", "seconds": 2.399, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 48, "r": 4, "status": "OPTIMAL", "seconds": 0.491, "witness": [0, 1, 2, 2, 0, 1, 0, 3, 2, 3, 1, 2, 1, 0, 1, 3, 1, 3, 1, 0, 2, 2, 3, 0, 0, 3, 3, 3, 3, 2, 3, 1, 3, 2, 3, 3, 3, 1, 0, 2, 3, 2, 2, 3, 3, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 49, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 49, "r": 2, "status": "INFEASIBLE", "seconds": 0.095, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 49, "r": 3, "status": "INFEASIBLE", "seconds": 3.102, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 49, "r": 4, "status": "OPTIMAL", "seconds": 0.494, "witness": [0, 0, 1, 2, 3, 1, 3, 0, 0, 3, 1, 3, 0, 3, 1, 2, 3, 2, 2, 0, 3, 0, 2, 3, 2, 3, 1, 2, 3, 1, 3, 2, 1, 2, 2, 3, 2, 2, 2, 2, 3, 2, 2, 0, 0, 3, 1, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 50, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 50, "r": 2, "status": "INFEASIBLE", "seconds": 0.1, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 50, "r": 3, "status": "INFEASIBLE", "seconds": 1.295, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 50, "r": 4, "status": "OPTIMAL", "seconds": 0.583, "witness": [0, 1, 0, 0, 2, 3, 3, 3, 3, 3, 1, 1, 0, 0, 3, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 0, 0, 1, 0, 2, 1, 0, 1, 1, 1, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 51, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 51, "r": 2, "status": "INFEASIBLE", "seconds": 0.098, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 51, "r": 3, "status": "INFEASIBLE", "seconds": 1.895, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 51, "r": 4, "status": "OPTIMAL", "seconds": 0.522, "witness": [0, 1, 1, 2, 1, 3, 2, 1, 0, 3, 3, 0, 0, 0, 3, 2, 3, 2, 0, 2, 0, 3, 2, 1, 2, 1, 3, 1, 1, 1, 3, 2, 0, 2, 0, 2, 1, 2, 3, 0, 2, 1, 0, 0, 0, 3, 1, 0, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 52, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 52, "r": 2, "status": "INFEASIBLE", "seconds": 0.105, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 52, "r": 3, "status": "INFEASIBLE", "seconds": 3.501, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 52, "r": 4, "status": "OPTIMAL", "seconds": 0.597, "witness": [0, 1, 1, 1, 0, 0, 2, 2, 3, 2, 2, 2, 3, 3, 3, 1, 1, 1, 3, 2, 1, 3, 1, 0, 0, 3, 3, 2, 0, 0, 0, 3, 0, 0, 0, 3, 1, 2, 2, 1, 3, 0, 2, 3, 3, 2, 2, 0, 2, 3, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 53, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 53, "r": 2, "status": "INFEASIBLE", "seconds": 0.104, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 53, "r": 3, "status": "INFEASIBLE", "seconds": 3.385, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 53, "r": 4, "status": "OPTIMAL", "seconds": 0.98, "witness": [0, 1, 2, 1, 0, 3, 2, 2, 0, 1, 2, 1, 0, 1, 2, 1, 3, 1, 3, 1, 2, 1, 3, 1, 3, 1, 3, 1, 0, 1, 3, 3, 2, 1, 3, 1, 2, 1, 3, 1, 3, 3, 3, 3, 1, 0, 2, 3, 2, 3, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 54, "r": 1, "status": "INFEASIBLE", "seconds": 0.002, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 54, "r": 2, "status": "INFEASIBLE", "seconds": 0.206, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 54, "r": 3, "status": "INFEASIBLE", "seconds": 4.998, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 54, "r": 4, "status": "OPTIMAL", "seconds": 0.69, "witness": [0, 1, 1, 2, 3, 3, 3, 3, 3, 3, 1, 3, 0, 0, 0, 0, 0, 2, 1, 1, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 55, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 55, "r": 2, "status": "INFEASIBLE", "seconds": 0.104, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 55, "r": 3, "status": "INFEASIBLE", "seconds": 3.083, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 55, "r": 4, "status": "OPTIMAL", "seconds": 0.817, "witness": [0, 1, 1, 2, 3, 3, 3, 3, 3, 3, 1, 3, 1, 0, 0, 0, 0, 0, 2, 1, 2, 2, 1, 2, 1, 2, 0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 2, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 56, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 56, "r": 2, "status": "INFEASIBLE", "seconds": 0.108, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 56, "r": 3, "status": "INFEASIBLE", "seconds": 5.315, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 56, "r": 4, "status": "OPTIMAL", "seconds": 1.092, "witness": [0, 1, 2, 2, 2, 3, 0, 1, 2, 1, 2, 1, 0, 0, 3, 3, 1, 3, 0, 0, 2, 1, 1, 3, 2, 0, 0, 1, 3, 1, 3, 0, 3, 2, 1, 3, 3, 0, 0, 1, 1, 3, 1, 3, 3, 0, 1, 3, 1, 2, 3, 3, 0, 3, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 57, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 57, "r": 2, "status": "INFEASIBLE", "seconds": 0.107, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 57, "r": 3, "status": "INFEASIBLE", "seconds": 4.098, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 57, "r": 4, "status": "OPTIMAL", "seconds": 1.119, "witness": [0, 1, 0, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 3, 0, 2, 1, 2, 0, 0, 1, 2, 0, 2, 1, 2, 1, 0, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 1, 0, 2, 1, 0, 0, 1, 1, 0, 0, 2, 1, 1, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 58, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 58, "r": 2, "status": "INFEASIBLE", "seconds": 0.171, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 58, "r": 3, "status": "INFEASIBLE", "seconds": 2.317, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 58, "r": 4, "status": "OPTIMAL", "seconds": 1.488, "witness": [0, 1, 0, 2, 3, 3, 3, 3, 1, 3, 1, 0, 1, 0, 3, 3, 2, 0, 2, 0, 2, 1, 2, 1, 2, 1, 2, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 2, 2, 2, 1, 0, 1, 3, 1, 2, 1, 0, 1, 1, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 59, "r": 1, "status": "INFEASIBLE", "seconds": 0.002, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 59, "r": 2, "status": "INFEASIBLE", "seconds": 0.106, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 59, "r": 3, "status": "INFEASIBLE", "seconds": 5.272, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 59, "r": 4, "status": "OPTIMAL", "seconds": 1.102, "witness": [0, 1, 2, 2, 2, 3, 0, 3, 0, 3, 1, 3, 0, 1, 1, 3, 2, 3, 2, 3, 2, 0, 1, 1, 2, 3, 1, 3, 1, 3, 0, 0, 0, 0, 0, 3, 1, 3, 1, 0, 2, 3, 2, 2, 2, 3, 0, 3, 2, 1, 1, 1, 0, 1, 3, 1, 3, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 60, "r": 1, "status": "INFEASIBLE", "seconds": 0.002, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 60, "r": 2, "status": "INFEASIBLE", "seconds": 0.096, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 60, "r": 3, "status": "INFEASIBLE", "seconds": 3.699, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 60, "r": 4, "status": "OPTIMAL", "seconds": 0.905, "witness": [0, 1, 1, 2, 1, 0, 2, 1, 3, 1, 3, 0, 1, 3, 2, 1, 1, 3, 0, 0, 3, 2, 3, 2, 0, 2, 3, 2, 3, 0, 0, 3, 2, 3, 2, 3, 2, 3, 2, 2, 3, 2, 3, 2, 3, 2, 3, 3, 0, 2, 0, 3, 3, 1, 3, 1, 3, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 61, "r": 1, "status": "INFEASIBLE", "seconds": 0.002, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 61, "r": 2, "status": "INFEASIBLE", "seconds": 0.178, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 61, "r": 3, "status": "INFEASIBLE", "seconds": 3.271, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 61, "r": 4, "status": "OPTIMAL", "seconds": 1.013, "witness": [0, 1, 2, 3, 1, 0, 0, 2, 3, 3, 2, 0, 0, 3, 1, 2, 3, 3, 0, 0, 1, 2, 3, 2, 0, 0, 3, 1, 1, 2, 0, 3, 2, 1, 2, 3, 0, 0, 0, 2, 3, 1, 2, 0, 3, 3, 1, 2, 1, 3, 2, 1, 1, 3, 1, 2, 2, 1, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 62, "r": 1, "status": "INFEASIBLE", "seconds": 0.012, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 62, "r": 2, "status": "INFEASIBLE", "seconds": 0.112, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 62, "r": 3, "status": "INFEASIBLE", "seconds": 6.084, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 62, "r": 4, "status": "OPTIMAL", "seconds": 1.112, "witness": [0, 0, 0, 1, 0, 2, 3, 3, 2, 3, 1, 1, 2, 1, 1, 3, 3, 3, 1, 0, 0, 0, 1, 3, 3, 1, 0, 2, 2, 2, 2, 3, 3, 1, 2, 2, 2, 1, 2, 1, 1, 3, 0, 0, 1, 2, 0, 3, 1, 3, 3, 2, 3, 2, 2, 1, 3, 2, 2, 1, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 63, "r": 1, "status": "INFEASIBLE", "seconds": 0.086, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 63, "r": 2, "status": "INFEASIBLE", "seconds": 0.195, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 63, "r": 3, "status": "INFEASIBLE", "seconds": 3.393, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 63, "r": 4, "status": "OPTIMAL", "seconds": 1.222, "witness": [0, 1, 1, 0, 2, 0, 0, 1, 3, 0, 1, 0, 3, 3, 0, 1, 0, 2, 1, 2, 3, 3, 2, 2, 3, 3, 1, 2, 1, 3, 3, 2, 2, 3, 3, 2, 2, 1, 3, 1, 2, 2, 1, 2, 3, 2, 3, 3, 2, 2, 3, 2, 2, 1, 3, 3, 1, 3, 3, 0, 0, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 64, "r": 1, "status": "INFEASIBLE", "seconds": 0.002, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 64, "r": 2, "status": "INFEASIBLE", "seconds": 0.105, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 64, "r": 3, "status": "INFEASIBLE", "seconds": 3.389, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 64, "r": 4, "status": "OPTIMAL", "seconds": 0.806, "witness": [0, 1, 1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 1, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 2, 2, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 1, 0, 0, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 65, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 65, "r": 2, "status": "INFEASIBLE", "seconds": 0.102, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 65, "r": 3, "status": "INFEASIBLE", "seconds": 3.579, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 65, "r": 4, "status": "OPTIMAL", "seconds": 0.883, "witness": [0, 1, 1, 2, 3, 3, 3, 3, 3, 3, 3, 1, 3, 1, 1, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 66, "r": 1, "status": "INFEASIBLE", "seconds": 0.004, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 66, "r": 2, "status": "INFEASIBLE", "seconds": 0.107, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 66, "r": 3, "status": "INFEASIBLE", "seconds": 4.097, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 66, "r": 4, "status": "OPTIMAL", "seconds": 2.075, "witness": [0, 0, 1, 2, 2, 1, 3, 2, 0, 1, 2, 2, 3, 3, 2, 1, 3, 0, 1, 3, 0, 0, 3, 3, 2, 1, 3, 0, 1, 0, 0, 1, 1, 3, 1, 1, 3, 3, 1, 0, 3, 1, 1, 3, 1, 1, 3, 3, 0, 3, 3, 0, 0, 1, 1, 3, 3, 3, 1, 3, 3, 3, 2, 3, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 67, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 67, "r": 2, "status": "INFEASIBLE", "seconds": 0.19, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 67, "r": 3, "status": "INFEASIBLE", "seconds": 3.662, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 67, "r": 4, "status": "OPTIMAL", "seconds": 1.201, "witness": [0, 1, 0, 1, 0, 1, 0, 2, 0, 1, 3, 1, 3, 2, 0, 1, 2, 3, 3, 1, 2, 1, 3, 0, 2, 1, 2, 3, 3, 1, 2, 3, 2, 3, 2, 1, 2, 1, 2, 3, 2, 1, 2, 2, 3, 1, 2, 2, 2, 1, 2, 2, 3, 2, 3, 2, 2, 2, 3, 3, 3, 1, 2, 3, 0, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 68, "r": 1, "status": "INFEASIBLE", "seconds": 0.003, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 68, "r": 2, "status": "INFEASIBLE", "seconds": 0.105, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 68, "r": 3, "status": "INFEASIBLE", "seconds": 6.099, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 68, "r": 4, "status": "OPTIMAL", "seconds": 2.911, "witness": [0, 1, 0, 2, 0, 0, 3, 0, 1, 0, 0, 3, 1, 2, 0, 2, 3, 1, 3, 1, 3, 1, 2, 3, 1, 3, 1, 2, 3, 2, 3, 2, 3, 3, 2, 3, 2, 1, 2, 1, 3, 1, 3, 2, 1, 2, 1, 3, 1, 3, 2, 3, 2, 3, 3, 1, 3, 2, 3, 3, 2, 3, 2, 3, 3, 3, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 69, "r": 1, "status": "INFEASIBLE", "seconds": 0.003, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 69, "r": 2, "status": "INFEASIBLE", "seconds": 0.111, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 69, "r": 3, "status": "INFEASIBLE", "seconds": 4.1, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 69, "r": 4, "status": "OPTIMAL", "seconds": 1.776, "witness": [0, 1, 2, 0, 2, 3, 0, 0, 0, 1, 2, 0, 0, 1, 2, 1, 0, 2, 3, 1, 3, 1, 2, 3, 3, 1, 3, 1, 2, 1, 3, 1, 3, 1, 3, 1, 3, 1, 2, 3, 3, 1, 3, 1, 2, 3, 3, 1, 3, 1, 3, 3, 3, 1, 3, 1, 3, 3, 2, 3, 3, 1, 2, 1, 2, 1, 2, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 70, "r": 1, "status": "INFEASIBLE", "seconds": 0.001, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 70, "r": 2, "status": "INFEASIBLE", "seconds": 0.208, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 70, "r": 3, "status": "INFEASIBLE", "seconds": 4.297, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 70, "r": 4, "status": "OPTIMAL", "seconds": 1.615, "witness": [0, 1, 2, 2, 2, 0, 2, 2, 2, 2, 2, 3, 3, 1, 2, 0, 0, 1, 3, 1, 1, 0, 0, 3, 1, 1, 0, 0, 3, 3, 3, 3, 0, 0, 3, 3, 3, 0, 0, 1, 1, 3, 3, 3, 0, 1, 3, 3, 3, 3, 1, 3, 1, 3, 0, 3, 0, 0, 3, 3, 0, 3, 3, 2, 0, 0, 3, 2, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 71, "r": 1, "status": "INFEASIBLE", "seconds": 0.002, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 71, "r": 2, "status": "INFEASIBLE", "seconds": 0.196, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 71, "r": 3, "status": "INFEASIBLE", "seconds": 6.593, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 71, "r": 4, "status": "OPTIMAL", "seconds": 1.578, "witness": [0, 1, 1, 2, 0, 2, 0, 2, 0, 2, 3, 2, 3, 2, 3, 1, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 1, 2, 1, 2, 1, 2, 1, 2, 0, 2, 0, 3, 0, 3, 0, 0, 0, 2, 1, 0, 0, 0, 3, 2, 0, 2, 3, 2, 3, 2, 3, 2, 1, 1, 1, 2, 1, 2, 3, 3, 3, 3, 3, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 72, "r": 1, "status": "INFEASIBLE", "seconds": 0.002, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 72, "r": 2, "status": "INFEASIBLE", "seconds": 0.193, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 72, "r": 3, "status": "INFEASIBLE", "seconds": 6.894, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 72, "r": 4, "status": "OPTIMAL", "seconds": 3.969, "witness": [0, 1, 1, 1, 1, 2, 2, 2, 3, 3, 3, 0, 0, 2, 2, 2, 2, 3, 3, 0, 0, 0, 2, 1, 1, 1, 1, 3, 3, 1, 3, 0, 0, 0, 0, 3, 3, 2, 3, 3, 0, 0, 0, 0, 0, 2, 3, 3, 1, 1, 1, 1, 2, 1, 0, 1, 3, 3, 1, 2, 2, 2, 0, 0, 3, 3, 3, 0, 3, 2, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 73, "r": 1, "status": "INFEASIBLE", "seconds": 0.002, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 73, "r": 2, "status": "INFEASIBLE", "seconds": 0.28, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 73, "r": 3, "status": "INFEASIBLE", "seconds": 7.009, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 73, "r": 4, "status": "OPTIMAL", "seconds": 1.92, "witness": [0, 1, 1, 0, 1, 1, 1, 2, 1, 1, 0, 3, 3, 1, 0, 2, 3, 1, 2, 2, 3, 0, 0, 2, 3, 0, 2, 2, 0, 3, 2, 3, 3, 3, 2, 2, 3, 3, 2, 2, 0, 3, 2, 2, 3, 3, 3, 2, 3, 3, 2, 0, 3, 3, 3, 2, 3, 2, 3, 2, 2, 3, 0, 3, 3, 0, 2, 3, 1, 2, 3, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 74, "r": 1, "status": "INFEASIBLE", "seconds": 0.002, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 74, "r": 2, "status": "INFEASIBLE", "seconds": 0.218, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 74, "r": 3, "status": "INFEASIBLE", "seconds": 3.98, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 74, "r": 4, "status": "OPTIMAL", "seconds": 3.392, "witness": [0, 0, 0, 1, 0, 0, 0, 2, 1, 0, 3, 3, 1, 3, 3, 3, 2, 1, 0, 0, 2, 2, 1, 3, 2, 3, 1, 3, 2, 2, 1, 1, 2, 2, 1, 1, 1, 2, 2, 1, 1, 3, 2, 1, 1, 2, 2, 2, 1, 2, 2, 3, 1, 1, 3, 2, 3, 2, 1, 1, 2, 1, 1, 1, 3, 3, 3, 3, 2, 3, 3, 2, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 75, "r": 1, "status": "INFEASIBLE", "seconds": 0.011, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 75, "r": 2, "status": "INFEASIBLE", "seconds": 0.195, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 75, "r": 3, "status": "INFEASIBLE", "seconds": 9.218, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 75, "r": 4, "status": "OPTIMAL", "seconds": 4.701, "witness": [0, 1, 0, 2, 0, 2, 3, 2, 3, 2, 1, 2, 1, 2, 0, 2, 0, 2, 0, 2, 3, 1, 3, 2, 0, 2, 3, 3, 3, 2, 1, 2, 3, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 3, 1, 1, 1, 1, 3, 2, 3, 1, 3, 1, 3, 3, 1, 2, 1, 3, 0, 2, 1, 2, 3, 1, 1, 0, 3, 2, 1, 3, 3, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 76, "r": 1, "status": "INFEASIBLE", "seconds": 0.069, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 76, "r": 2, "status": "INFEASIBLE", "seconds": 0.4, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 76, "r": 3, "status": "INFEASIBLE", "seconds": 6.408, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 76, "r": 4, "status": "OPTIMAL", "seconds": 10.774, "witness": [0, 1, 1, 2, 1, 2, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 3, 3, 3, 2, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 0, 0, 0, 0, 3, 2, 2, 2, 3, 2, 3, 3, 3, 2, 3, 2, 0, 0, 0, 3, 3, 2, 3, 3, 2, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 77, "r": 1, "status": "INFEASIBLE", "seconds": 0.012, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 77, "r": 2, "status": "INFEASIBLE", "seconds": 0.698, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 77, "r": 3, "status": "INFEASIBLE", "seconds": 11.005, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 77, "r": 4, "status": "OPTIMAL", "seconds": 3.49, "witness": [0, 1, 1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 78, "r": 1, "status": "INFEASIBLE", "seconds": 0.005, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 78, "r": 2, "status": "INFEASIBLE", "seconds": 0.404, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 78, "r": 3, "status": "INFEASIBLE", "seconds": 7.874, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 78, "r": 4, "status": "OPTIMAL", "seconds": 2.187, "witness": [0, 1, 1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 1, 3, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 2, 2, 2, 2, 2, 0, 2, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 79, "r": 1, "status": "INFEASIBLE", "seconds": 0.007, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 79, "r": 2, "status": "INFEASIBLE", "seconds": 0.419, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 79, "r": 3, "status": "INFEASIBLE", "seconds": 9.722, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 79, "r": 4, "status": "OPTIMAL", "seconds": 8.612, "witness": [0, 1, 0, 2, 0, 3, 0, 2, 0, 3, 1, 2, 1, 2, 0, 2, 0, 2, 1, 2, 0, 2, 3, 2, 1, 2, 1, 2, 1, 2, 3, 1, 3, 2, 3, 2, 3, 2, 3, 1, 3, 1, 3, 1, 3, 1, 3, 2, 3, 2, 1, 3, 3, 2, 3, 1, 3, 3, 3, 3, 3, 3, 1, 3, 1, 2, 3, 2, 1, 2, 1, 2, 1, 3, 3, 3, 3, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 80, "r": 1, "status": "INFEASIBLE", "seconds": 0.006, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 80, "r": 2, "status": "INFEASIBLE", "seconds": 0.497, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 80, "r": 3, "status": "INFEASIBLE", "seconds": 9.981, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 80, "r": 4, "status": "OPTIMAL", "seconds": 4.725, "witness": [0, 1, 1, 2, 1, 1, 1, 1, 3, 0, 1, 1, 1, 2, 3, 0, 1, 2, 3, 3, 0, 2, 2, 3, 3, 0, 2, 2, 3, 3, 0, 2, 2, 3, 0, 0, 2, 3, 3, 0, 2, 2, 3, 3, 2, 2, 0, 3, 3, 2, 2, 0, 3, 3, 2, 2, 3, 3, 2, 0, 0, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 2, 2, 3, 0, 1, 3, 2, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 81, "r": 1, "status": "INFEASIBLE", "seconds": 0.006, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 81, "r": 2, "status": "INFEASIBLE", "seconds": 0.513, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 81, "r": 3, "status": "INFEASIBLE", "seconds": 13.691, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 81, "r": 4, "status": "OPTIMAL", "seconds": 8.193, "witness": [0, 0, 0, 0, 1, 0, 0, 2, 0, 0, 0, 0, 3, 2, 0, 3, 2, 1, 3, 1, 3, 2, 1, 3, 2, 1, 2, 1, 1, 2, 1, 3, 2, 3, 3, 1, 3, 2, 1, 3, 2, 3, 3, 1, 3, 1, 2, 3, 1, 3, 1, 2, 3, 3, 2, 3, 2, 3, 1, 2, 3, 2, 2, 1, 2, 1, 3, 2, 2, 2, 2, 2, 1, 2, 3, 2, 3, 1, 3, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 82, "r": 1, "status": "INFEASIBLE", "seconds": 0.003, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 82, "r": 2, "status": "INFEASIBLE", "seconds": 0.794, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 82, "r": 3, "status": "INFEASIBLE", "seconds": 12.898, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 82, "r": 4, "status": "OPTIMAL", "seconds": 7.099, "witness": [0, 1, 0, 0, 0, 2, 0, 0, 3, 0, 0, 3, 0, 2, 3, 0, 2, 1, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 3, 3, 1, 2, 3, 2, 3, 3, 2, 2, 3, 2, 2, 3, 2, 1, 3, 2, 2, 3, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 3, 2, 2, 3, 3, 2, 3, 3, 2, 3, 1, 2, 2, 3, 1, 3, 1, 3, 1, 2, 3, 3, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 83, "r": 1, "status": "INFEASIBLE", "seconds": 0.006, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 83, "r": 2, "status": "INFEASIBLE", "seconds": 0.612, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 83, "r": 3, "status": "INFEASIBLE", "seconds": 17.015, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 83, "r": 4, "status": "OPTIMAL", "seconds": 7.207, "witness": [0, 1, 0, 2, 1, 2, 1, 2, 1, 3, 1, 2, 0, 2, 1, 2, 0, 2, 1, 2, 3, 2, 0, 2, 1, 2, 3, 2, 3, 2, 3, 2, 0, 2, 0, 2, 3, 2, 3, 2, 0, 2, 3, 2, 3, 2, 3, 2, 3, 3, 3, 2, 3, 0, 3, 2, 3, 3, 3, 3, 3, 2, 3, 0, 3, 3, 3, 3, 3, 3, 3, 3, 0, 0, 3, 2, 3, 2, 3, 2, 2, 1], "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 84, "r": 1, "status": "INFEASIBLE", "seconds": 0.006, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 84, "r": 2, "status": "INFEASIBLE", "seconds": 0.623, "witness": null, "solver": "ortools-cpsat", "workers": 4, "seed": 360}
+{"n": 84, "r": 3, "status": "INFEASIBLE", "seconds": 20.801, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 84, "r": 4, "status": "OPTIMAL", "seconds": 7.298, "witness": [0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 0, 1, 2, 3, 0, 2, 3, 0, 1, 2, 3, 1, 2, 3, 1, 2, 3, 3, 1, 2, 3, 1, 2, 3, 1, 2, 2, 3, 1, 2, 3, 1, 2, 3, 3, 2, 3, 3, 2, 2, 3, 3, 2, 1, 3, 2, 1, 3, 2, 2, 3, 3, 2, 1, 3, 3, 1, 3, 2, 2, 3, 2, 3, 3, 3, 1, 3, 2, 3, 3, 3, 3, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 85, "r": 1, "status": "INFEASIBLE", "seconds": 0.009, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 85, "r": 2, "status": "INFEASIBLE", "seconds": 0.511, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 85, "r": 3, "status": "INFEASIBLE", "seconds": 15.82, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 85, "r": 4, "status": "OPTIMAL", "seconds": 5.976, "witness": [0, 1, 0, 2, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 3, 0, 1, 2, 1, 0, 1, 3, 1, 2, 3, 3, 2, 2, 1, 3, 1, 3, 1, 2, 1, 3, 1, 3, 1, 3, 1, 2, 2, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 2, 2, 3, 3, 1, 2, 3, 3, 1, 2, 2, 2, 3, 3, 2, 2, 2, 3, 3, 3, 1, 3, 2, 1, 3, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 86, "r": 1, "status": "INFEASIBLE", "seconds": 0.015, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 86, "r": 2, "status": "INFEASIBLE", "seconds": 0.393, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 86, "r": 3, "status": "INFEASIBLE", "seconds": 15.203, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 86, "r": 4, "status": "OPTIMAL", "seconds": 19.67, "witness": [0, 0, 1, 0, 0, 2, 1, 0, 2, 1, 0, 2, 1, 0, 2, 3, 0, 2, 3, 0, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 3, 2, 3, 3, 2, 3, 3, 2, 2, 3, 2, 2, 3, 2, 2, 3, 2, 2, 3, 2, 2, 3, 2, 2, 3, 2, 2, 3, 3, 2, 3, 3, 2, 3, 2, 2, 3, 1, 2, 3, 1, 2, 3, 3, 3, 1, 1, 3, 3, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 87, "r": 1, "status": "INFEASIBLE", "seconds": 0.003, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 87, "r": 2, "status": "INFEASIBLE", "seconds": 0.387, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 87, "r": 3, "status": "INFEASIBLE", "seconds": 15.877, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 87, "r": 4, "status": "OPTIMAL", "seconds": 4.884, "witness": [0, 1, 0, 1, 2, 2, 0, 1, 0, 3, 0, 3, 0, 3, 2, 3, 2, 3, 0, 3, 2, 3, 0, 3, 2, 3, 1, 3, 1, 3, 2, 3, 1, 3, 1, 3, 2, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 1, 1, 3, 1, 3, 1, 3, 1, 1, 2, 1, 2, 1, 2, 3, 2, 3, 3, 3, 3, 1, 2, 3, 0, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 88, "r": 1, "status": "INFEASIBLE", "seconds": 0.006, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 88, "r": 2, "status": "INFEASIBLE", "seconds": 0.522, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 88, "r": 3, "status": "INFEASIBLE", "seconds": 13.207, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 88, "r": 4, "status": "OPTIMAL", "seconds": 14.471, "witness": [0, 0, 0, 0, 0, 1, 0, 0, 2, 0, 3, 2, 0, 0, 2, 0, 3, 1, 1, 3, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 1, 2, 2, 1, 3, 2, 3, 2, 2, 3, 2, 2, 1, 1, 2, 3, 2, 2, 3, 1, 2, 3, 2, 2, 3, 1, 2, 3, 2, 3, 3, 1, 2, 2, 2, 3, 3, 3, 3, 3, 2, 3, 1, 3, 2, 2, 2, 1, 1, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 89, "r": 1, "status": "INFEASIBLE", "seconds": 0.011, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 89, "r": 2, "status": "INFEASIBLE", "seconds": 0.413, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 89, "r": 3, "status": "INFEASIBLE", "seconds": 9.508, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 89, "r": 4, "status": "OPTIMAL", "seconds": 5.526, "witness": [0, 1, 0, 1, 2, 3, 0, 3, 0, 3, 0, 3, 2, 3, 0, 3, 2, 3, 0, 3, 2, 3, 1, 3, 2, 3, 2, 3, 0, 3, 2, 3, 1, 3, 2, 3, 1, 3, 2, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 2, 1, 3, 2, 3, 1, 3, 2, 2, 1, 3, 2, 2, 2, 1, 2, 2, 2, 3, 2, 3, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 90, "r": 1, "status": "INFEASIBLE", "seconds": 0.005, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 90, "r": 2, "status": "INFEASIBLE", "seconds": 0.368, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 90, "r": 3, "status": "INFEASIBLE", "seconds": 14.507, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 90, "r": 4, "status": "OPTIMAL", "seconds": 8.216, "witness": [0, 0, 0, 0, 0, 1, 0, 0, 0, 2, 1, 3, 0, 0, 2, 2, 1, 3, 0, 2, 2, 1, 3, 3, 2, 2, 1, 1, 3, 3, 2, 1, 1, 3, 3, 2, 2, 1, 3, 3, 2, 2, 1, 1, 3, 2, 2, 1, 1, 1, 2, 2, 1, 1, 1, 2, 2, 2, 1, 1, 2, 2, 3, 1, 1, 1, 2, 3, 1, 3, 1, 1, 2, 1, 1, 2, 1, 1, 2, 3, 1, 3, 2, 3, 2, 3, 3, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 91, "r": 1, "status": "INFEASIBLE", "seconds": 0.016, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 91, "r": 2, "status": "INFEASIBLE", "seconds": 1.194, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 91, "r": 3, "status": "INFEASIBLE", "seconds": 14.098, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 91, "r": 4, "status": "OPTIMAL", "seconds": 8.521, "witness": [0, 1, 0, 2, 0, 0, 0, 3, 0, 3, 1, 3, 0, 2, 1, 3, 1, 3, 0, 3, 1, 3, 1, 3, 2, 3, 0, 3, 1, 3, 2, 3, 2, 3, 1, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 1, 3, 2, 3, 1, 3, 1, 3, 3, 3, 1, 3, 2, 3, 1, 2, 1, 3, 1, 3, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 92, "r": 1, "status": "INFEASIBLE", "seconds": 0.007, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 92, "r": 2, "status": "INFEASIBLE", "seconds": 0.799, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 92, "r": 3, "status": "INFEASIBLE", "seconds": 16.934, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 92, "r": 4, "status": "OPTIMAL", "seconds": 12.418, "witness": [0, 0, 1, 0, 0, 2, 0, 0, 0, 0, 0, 3, 1, 0, 3, 1, 3, 2, 1, 0, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 2, 3, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 2, 3, 2, 2, 3, 2, 2, 3, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 2, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 2, 1, 2, 2, 1, 2, 1, 1, 3, 3, 3, 1, 1, 3, 3, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 93, "r": 1, "status": "INFEASIBLE", "seconds": 0.006, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 93, "r": 2, "status": "INFEASIBLE", "seconds": 0.999, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 93, "r": 3, "status": "INFEASIBLE", "seconds": 17.5, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 93, "r": 4, "status": "OPTIMAL", "seconds": 7.206, "witness": [0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 1, 2, 1, 2, 1, 0, 1, 0, 1, 2, 1, 2, 1, 0, 1, 2, 1, 2, 1, 3, 1, 3, 1, 2, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 1, 3, 2, 3, 1, 3, 1, 3, 1, 2, 1, 2, 3, 2, 2, 3, 3, 3, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 94, "r": 1, "status": "INFEASIBLE", "seconds": 0.007, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 94, "r": 2, "status": "INFEASIBLE", "seconds": 0.708, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 94, "r": 3, "status": "INFEASIBLE", "seconds": 33.41, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 94, "r": 4, "status": "OPTIMAL", "seconds": 20.604, "witness": [0, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 3, 3, 3, 3, 2, 2, 1, 1, 1, 1, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 3, 3, 3, 3, 0, 3, 3, 3, 1, 1, 0, 1, 3, 1, 3, 3, 3, 0, 0, 0, 0, 3, 0, 3, 0, 3, 3, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 95, "r": 1, "status": "INFEASIBLE", "seconds": 0.016, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 95, "r": 2, "status": "INFEASIBLE", "seconds": 1.013, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 95, "r": 3, "status": "INFEASIBLE", "seconds": 15.781, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 95, "r": 4, "status": "OPTIMAL", "seconds": 8.691, "witness": [0, 0, 1, 2, 1, 3, 1, 3, 1, 3, 0, 3, 0, 3, 0, 3, 1, 3, 1, 3, 1, 3, 0, 3, 1, 3, 0, 3, 2, 3, 2, 3, 2, 3, 0, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 2, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 1, 2, 1, 0, 0, 2, 2, 2, 2, 3, 3, 3, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 96, "r": 1, "status": "INFEASIBLE", "seconds": 0.004, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 96, "r": 2, "status": "INFEASIBLE", "seconds": 0.384, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 96, "r": 3, "status": "INFEASIBLE", "seconds": 11.683, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 96, "r": 4, "status": "OPTIMAL", "seconds": 191.398, "witness": [0, 1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 1, 2, 1, 1, 1, 1, 1, 0, 0, 0, 1, 2, 0, 1, 1, 1, 0, 2, 2, 1, 1, 1, 3, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 97, "r": 1, "status": "INFEASIBLE", "seconds": 0.004, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 97, "r": 2, "status": "INFEASIBLE", "seconds": 0.375, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 97, "r": 3, "status": "INFEASIBLE", "seconds": 27.903, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 97, "r": 4, "status": "OPTIMAL", "seconds": 5.911, "witness": [0, 1, 2, 1, 3, 0, 2, 1, 2, 1, 3, 1, 2, 1, 3, 1, 0, 1, 2, 1, 3, 1, 0, 1, 2, 1, 0, 1, 2, 1, 3, 1, 0, 1, 2, 1, 3, 1, 0, 1, 3, 1, 0, 1, 0, 1, 3, 1, 0, 1, 2, 1, 3, 1, 0, 1, 3, 1, 0, 1, 0, 1, 3, 1, 0, 1, 3, 1, 3, 2, 0, 1, 2, 1, 0, 1, 0, 1, 2, 2, 0, 1, 3, 1, 0, 1, 3, 0, 2, 1, 2, 2, 2, 3, 3, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 98, "r": 1, "status": "INFEASIBLE", "seconds": 0.024, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 98, "r": 2, "status": "INFEASIBLE", "seconds": 0.78, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 98, "r": 3, "status": "INFEASIBLE", "seconds": 23.89, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 98, "r": 4, "status": "OPTIMAL", "seconds": 124.297, "witness": [0, 0, 0, 0, 0, 1, 0, 0, 2, 1, 0, 3, 1, 0, 3, 1, 0, 3, 2, 0, 3, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 2, 3, 3, 2, 3, 2, 2, 1, 3, 2, 3, 3, 2, 3, 1, 2, 3, 3, 2, 3, 3, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 2, 3, 2, 3, 3, 1, 2, 3, 2, 3, 3, 1, 2, 2, 2, 3, 3, 3, 1, 3, 3, 1, 1, 3, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 99, "r": 1, "status": "INFEASIBLE", "seconds": 0.076, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 99, "r": 2, "status": "INFEASIBLE", "seconds": 0.704, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 99, "r": 3, "status": "INFEASIBLE", "seconds": 23.11, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 99, "r": 4, "status": "OPTIMAL", "seconds": 17.681, "witness": [0, 1, 0, 2, 0, 1, 0, 1, 0, 1, 0, 1, 3, 2, 3, 1, 0, 1, 3, 1, 3, 1, 0, 1, 0, 1, 3, 1, 3, 1, 2, 1, 3, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 3, 2, 3, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 3, 1, 3, 3, 2, 1, 2, 1, 3, 1, 3, 1, 3, 1, 3, 3, 2, 2, 3, 2, 3, 2, 3, 3, 3, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 100, "r": 1, "status": "INFEASIBLE", "seconds": 0.012, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 100, "r": 2, "status": "INFEASIBLE", "seconds": 0.689, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 100, "r": 3, "status": "INFEASIBLE", "seconds": 21.908, "witness": null, "solver": "ortools-cpsat", "workers": 2, "seed": 360}
+{"n": 100, "r": 4, "status": "OPTIMAL", "seconds": 124.398, "witness": [0, 0, 1, 0, 0, 2, 0, 1, 2, 0, 1, 2, 0, 1, 2, 0, 3, 2, 0, 3, 2, 0, 3, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 1, 3, 2, 3, 3, 2, 3, 3, 2, 3, 2, 2, 3, 2, 2, 3, 2, 2, 3, 1, 2, 3, 2, 2, 3, 1, 2, 3, 2, 2, 3, 2, 2, 3, 2, 2, 3, 2, 2, 3, 2, 2, 3, 2, 1, 3, 2, 2, 1, 2, 1, 3, 2, 3, 3, 3, 2, 3, 2, 1], "solver": "ortools-cpsat", "workers": 2, "seed": 360}

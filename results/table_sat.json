@@ -1,0 +1,580 @@
+[
+ {
+  "n": 2,
+  "f": 1,
+  "dp": "ANALYTIC"
+ },
+ {
+  "n": 3,
+  "f": 2,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 4,
+  "f": 2,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 5,
+  "f": 2,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 6,
+  "f": 2,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 7,
+  "f": 2,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 8,
+  "f": 2,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 9,
+  "f": 2,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 10,
+  "f": 2,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 11,
+  "f": 2,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 12,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 13,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 14,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 15,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 16,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 17,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 18,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 19,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 20,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 21,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 22,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 23,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 24,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 25,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 26,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 27,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 28,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 29,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 30,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 31,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 32,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 33,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 34,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 35,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 36,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 37,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 38,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 39,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 40,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 41,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 42,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 43,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 44,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 45,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 46,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 47,
+  "f": 3,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 48,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 49,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 50,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 51,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 52,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 53,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 54,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 55,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 56,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 57,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 58,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 59,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 60,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 61,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 62,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 63,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 64,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 65,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 66,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 67,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 68,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 69,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 70,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 71,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 72,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 73,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 74,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 75,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 76,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 77,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 78,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 79,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 80,
+  "f": 4,
+  "dp": "AGREE",
+  "hyperedge": "AGREE"
+ },
+ {
+  "n": 81,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 82,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 83,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 84,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 85,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 86,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 87,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 88,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 89,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 90,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 91,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 92,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 93,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 94,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 95,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 96,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 97,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 98,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 99,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 100,
+  "f": 4,
+  "dp": "AGREE"
+ },
+ {
+  "n": 101,
+  "f": 4,
+  "dp": "AGREE"
+ }
+]

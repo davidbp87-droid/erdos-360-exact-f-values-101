@@ -1,0 +1,2 @@
+cpsat 101 r 4 OPTIMAL 5.812s
+sat-fast 101 r 3 UNSAT 8.69s

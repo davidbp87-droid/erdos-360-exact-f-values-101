@@ -1,0 +1,126 @@
+{"n": 3, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 21, "solver": "cadical195", "mode": "dp"}
+{"n": 3, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 4, "solver": "cadical195", "subsets": 1, "mode": "hyperedge"}
+{"n": 4, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 34, "solver": "cadical195", "mode": "dp"}
+{"n": 4, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 5, "solver": "cadical195", "subsets": 1, "mode": "hyperedge"}
+{"n": 5, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 50, "solver": "cadical195", "mode": "dp"}
+{"n": 5, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 7, "solver": "cadical195", "subsets": 2, "mode": "hyperedge"}
+{"n": 6, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 69, "solver": "cadical195", "mode": "dp"}
+{"n": 6, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 9, "solver": "cadical195", "subsets": 3, "mode": "hyperedge"}
+{"n": 7, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 91, "solver": "cadical195", "mode": "dp"}
+{"n": 7, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 11, "solver": "cadical195", "subsets": 4, "mode": "hyperedge"}
+{"n": 8, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 116, "solver": "cadical195", "mode": "dp"}
+{"n": 8, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 13, "solver": "cadical195", "subsets": 5, "mode": "hyperedge"}
+{"n": 9, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 144, "solver": "cadical195", "mode": "dp"}
+{"n": 9, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 16, "solver": "cadical195", "subsets": 7, "mode": "hyperedge"}
+{"n": 10, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 175, "solver": "cadical195", "mode": "dp"}
+{"n": 10, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 19, "solver": "cadical195", "subsets": 9, "mode": "hyperedge"}
+{"n": 11, "r": 1, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 209, "solver": "cadical195", "mode": "dp"}
+{"n": 11, "r": 1, "status": "UNSAT", "seconds": 0.014, "witness": null, "clauses": 22, "solver": "cadical195", "subsets": 11, "mode": "hyperedge"}
+{"n": 12, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 491, "solver": "cadical195", "mode": "dp"}
+{"n": 12, "r": 2, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 51, "solver": "cadical195", "subsets": 14, "mode": "hyperedge"}
+{"n": 13, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 571, "solver": "cadical195", "mode": "dp"}
+{"n": 13, "r": 2, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 59, "solver": "cadical195", "subsets": 17, "mode": "hyperedge"}
+{"n": 14, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 657, "solver": "cadical195", "mode": "dp"}
+{"n": 14, "r": 2, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 69, "solver": "cadical195", "subsets": 21, "mode": "hyperedge"}
+{"n": 15, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 749, "solver": "cadical195", "mode": "dp"}
+{"n": 15, "r": 2, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 81, "solver": "cadical195", "subsets": 26, "mode": "hyperedge"}
+{"n": 16, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 847, "solver": "cadical195", "mode": "dp"}
+{"n": 16, "r": 2, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 93, "solver": "cadical195", "subsets": 31, "mode": "hyperedge"}
+{"n": 17, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 951, "solver": "cadical195", "mode": "dp"}
+{"n": 17, "r": 2, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 107, "solver": "cadical195", "subsets": 37, "mode": "hyperedge"}
+{"n": 18, "r": 2, "status": "UNSAT", "seconds": 0.002, "witness": null, "clauses": 1061, "solver": "cadical195", "mode": "dp"}
+{"n": 18, "r": 2, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 125, "solver": "cadical195", "subsets": 45, "mode": "hyperedge"}
+{"n": 19, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 1177, "solver": "cadical195", "mode": "dp"}
+{"n": 19, "r": 2, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 143, "solver": "cadical195", "subsets": 53, "mode": "hyperedge"}
+{"n": 20, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 1299, "solver": "cadical195", "mode": "dp"}
+{"n": 20, "r": 2, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 165, "solver": "cadical195", "subsets": 63, "mode": "hyperedge"}
+{"n": 21, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 1427, "solver": "cadical195", "mode": "dp"}
+{"n": 21, "r": 2, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 191, "solver": "cadical195", "subsets": 75, "mode": "hyperedge"}
+{"n": 22, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 1561, "solver": "cadical195", "mode": "dp"}
+{"n": 22, "r": 2, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 219, "solver": "cadical195", "subsets": 88, "mode": "hyperedge"}
+{"n": 23, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 1701, "solver": "cadical195", "mode": "dp"}
+{"n": 23, "r": 2, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 251, "solver": "cadical195", "subsets": 103, "mode": "hyperedge"}
+{"n": 24, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 1847, "solver": "cadical195", "mode": "dp"}
+{"n": 24, "r": 2, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 289, "solver": "cadical195", "subsets": 121, "mode": "hyperedge"}
+{"n": 25, "r": 2, "status": "UNSAT", "seconds": 0.002, "witness": null, "clauses": 1999, "solver": "cadical195", "mode": "dp"}
+{"n": 25, "r": 2, "status": "UNSAT", "seconds": 0.0, "witness": null, "clauses": 331, "solver": "cadical195", "subsets": 141, "mode": "hyperedge"}
+{"n": 26, "r": 2, "status": "UNSAT", "seconds": 0.002, "witness": null, "clauses": 2157, "solver": "cadical195", "mode": "dp"}
+{"n": 26, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 379, "solver": "cadical195", "subsets": 164, "mode": "hyperedge"}
+{"n": 27, "r": 2, "status": "UNSAT", "seconds": 0.029, "witness": null, "clauses": 2321, "solver": "cadical195", "mode": "dp"}
+{"n": 27, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 435, "solver": "cadical195", "subsets": 191, "mode": "hyperedge"}
+{"n": 28, "r": 2, "status": "UNSAT", "seconds": 0.002, "witness": null, "clauses": 2491, "solver": "cadical195", "mode": "dp"}
+{"n": 28, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 497, "solver": "cadical195", "subsets": 221, "mode": "hyperedge"}
+{"n": 29, "r": 2, "status": "UNSAT", "seconds": 0.002, "witness": null, "clauses": 2667, "solver": "cadical195", "mode": "dp"}
+{"n": 29, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 567, "solver": "cadical195", "subsets": 255, "mode": "hyperedge"}
+{"n": 30, "r": 2, "status": "UNSAT", "seconds": 0.002, "witness": null, "clauses": 2849, "solver": "cadical195", "mode": "dp"}
+{"n": 30, "r": 2, "status": "UNSAT", "seconds": 0.002, "witness": null, "clauses": 649, "solver": "cadical195", "subsets": 295, "mode": "hyperedge"}
+{"n": 31, "r": 2, "status": "UNSAT", "seconds": 0.002, "witness": null, "clauses": 3037, "solver": "cadical195", "mode": "dp"}
+{"n": 31, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 739, "solver": "cadical195", "subsets": 339, "mode": "hyperedge"}
+{"n": 32, "r": 2, "status": "UNSAT", "seconds": 0.003, "witness": null, "clauses": 3231, "solver": "cadical195", "mode": "dp"}
+{"n": 32, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 841, "solver": "cadical195", "subsets": 389, "mode": "hyperedge"}
+{"n": 33, "r": 2, "status": "UNSAT", "seconds": 0.002, "witness": null, "clauses": 3431, "solver": "cadical195", "mode": "dp"}
+{"n": 33, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 959, "solver": "cadical195", "subsets": 447, "mode": "hyperedge"}
+{"n": 34, "r": 2, "status": "UNSAT", "seconds": 0.003, "witness": null, "clauses": 3637, "solver": "cadical195", "mode": "dp"}
+{"n": 34, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 1089, "solver": "cadical195", "subsets": 511, "mode": "hyperedge"}
+{"n": 35, "r": 2, "status": "UNSAT", "seconds": 0.003, "witness": null, "clauses": 3849, "solver": "cadical195", "mode": "dp"}
+{"n": 35, "r": 2, "status": "UNSAT", "seconds": 0.001, "witness": null, "clauses": 1237, "solver": "cadical195", "subsets": 584, "mode": "hyperedge"}
+{"n": 36, "r": 2, "status": "UNSAT", "seconds": 0.005, "witness": null, "clauses": 4067, "solver": "cadical195", "mode": "dp"}
+{"n": 36, "r": 2, "status": "UNSAT", "seconds": 0.002, "witness": null, "clauses": 1405, "solver": "cadical195", "subsets": 667, "mode": "hyperedge"}
+{"n": 37, "r": 2, "status": "UNSAT", "seconds": 0.005, "witness": null, "clauses": 4291, "solver": "cadical195", "mode": "dp"}
+{"n": 37, "r": 2, "status": "UNSAT", "seconds": 0.002, "witness": null, "clauses": 1591, "solver": "cadical195", "subsets": 759, "mode": "hyperedge"}
+{"n": 38, "r": 2, "status": "UNSAT", "seconds": 0.006, "witness": null, "clauses": 4521, "solver": "cadical195", "mode": "dp"}
+{"n": 38, "r": 2, "status": "UNSAT", "seconds": 0.002, "witness": null, "clauses": 1801, "solver": "cadical195", "subsets": 863, "mode": "hyperedge"}
+{"n": 39, "r": 2, "status": "UNSAT", "seconds": 0.006, "witness": null, "clauses": 4757, "solver": "cadical195", "mode": "dp"}
+{"n": 39, "r": 2, "status": "UNSAT", "seconds": 0.003, "witness": null, "clauses": 2039, "solver": "cadical195", "subsets": 981, "mode": "hyperedge"}
+{"n": 40, "r": 2, "status": "UNSAT", "seconds": 0.006, "witness": null, "clauses": 4999, "solver": "cadical195", "mode": "dp"}
+{"n": 40, "r": 2, "status": "UNSAT", "seconds": 0.003, "witness": null, "clauses": 2303, "solver": "cadical195", "subsets": 1112, "mode": "hyperedge"}
+{"n": 41, "r": 2, "status": "UNSAT", "seconds": 0.006, "witness": null, "clauses": 5247, "solver": "cadical195", "mode": "dp"}
+{"n": 41, "r": 2, "status": "UNSAT", "seconds": 0.003, "witness": null, "clauses": 2599, "solver": "cadical195", "subsets": 1259, "mode": "hyperedge"}
+{"n": 42, "r": 3, "status": "UNSAT", "seconds": 0.924, "witness": null, "clauses": 8292, "solver": "cadical195", "mode": "dp"}
+{"n": 42, "r": 3, "status": "UNSAT", "seconds": 0.393, "witness": null, "clauses": 4440, "solver": "cadical195", "subsets": 1425, "mode": "hyperedge"}
+{"n": 43, "r": 2, "status": "UNSAT", "seconds": 0.01, "witness": null, "clauses": 5761, "solver": "cadical195", "mode": "dp"}
+{"n": 43, "r": 2, "status": "UNSAT", "seconds": 0.002, "witness": null, "clauses": 3303, "solver": "cadical195", "subsets": 1609, "mode": "hyperedge"}
+{"n": 44, "r": 3, "status": "UNSAT", "seconds": 0.686, "witness": null, "clauses": 9083, "solver": "cadical195", "mode": "dp"}
+{"n": 44, "r": 3, "status": "UNSAT", "seconds": 0.328, "witness": null, "clauses": 5618, "solver": "cadical195", "subsets": 1815, "mode": "hyperedge"}
+{"n": 45, "r": 3, "status": "UNSAT", "seconds": 0.726, "witness": null, "clauses": 9492, "solver": "cadical195", "mode": "dp"}
+{"n": 45, "r": 3, "status": "UNSAT", "seconds": 0.504, "witness": null, "clauses": 6318, "solver": "cadical195", "subsets": 2047, "mode": "hyperedge"}
+{"n": 46, "r": 3, "status": "UNSAT", "seconds": 0.78, "witness": null, "clauses": 9910, "solver": "cadical195", "mode": "dp"}
+{"n": 46, "r": 3, "status": "UNSAT", "seconds": 0.475, "witness": null, "clauses": 7090, "solver": "cadical195", "subsets": 2303, "mode": "hyperedge"}
+{"n": 47, "r": 2, "status": "UNSAT", "seconds": 0.005, "witness": null, "clauses": 6861, "solver": "cadical195", "mode": "dp"}
+{"n": 47, "r": 2, "status": "UNSAT", "seconds": 0.003, "witness": null, "clauses": 5271, "solver": "cadical195", "subsets": 2589, "mode": "hyperedge"}
+{"n": 48, "r": 3, "status": "UNSAT", "seconds": 0.972, "witness": null, "clauses": 10773, "solver": "cadical195", "mode": "dp"}
+{"n": 48, "r": 3, "status": "UNSAT", "seconds": 0.494, "witness": null, "clauses": 8916, "solver": "cadical195", "subsets": 2909, "mode": "hyperedge"}
+{"n": 49, "r": 3, "status": "UNSAT", "seconds": 0.859, "witness": null, "clauses": 11218, "solver": "cadical195", "mode": "dp"}
+{"n": 49, "r": 3, "status": "UNSAT", "seconds": 0.571, "witness": null, "clauses": 9982, "solver": "cadical195", "subsets": 3263, "mode": "hyperedge"}
+{"n": 50, "r": 3, "status": "UNSAT", "seconds": 0.905, "witness": null, "clauses": 11672, "solver": "cadical195", "mode": "dp"}
+{"n": 50, "r": 3, "status": "UNSAT", "seconds": 0.588, "witness": null, "clauses": 11168, "solver": "cadical195", "subsets": 3657, "mode": "hyperedge"}
+{"n": 51, "r": 3, "status": "UNSAT", "seconds": 0.883, "witness": null, "clauses": 12135, "solver": "cadical195", "mode": "dp"}
+{"n": 51, "r": 3, "status": "UNSAT", "seconds": 0.762, "witness": null, "clauses": 12489, "solver": "cadical195", "subsets": 4096, "mode": "hyperedge"}
+{"n": 52, "r": 3, "status": "UNSAT", "seconds": 1.074, "witness": null, "clauses": 12607, "solver": "cadical195", "mode": "dp"}
+{"n": 52, "r": 3, "status": "UNSAT", "seconds": 0.816, "witness": null, "clauses": 13948, "solver": "cadical195", "subsets": 4581, "mode": "hyperedge"}
+{"n": 53, "r": 3, "status": "UNSAT", "seconds": 1.024, "witness": null, "clauses": 13088, "solver": "cadical195", "mode": "dp"}
+{"n": 53, "r": 3, "status": "UNSAT", "seconds": 0.824, "witness": null, "clauses": 15566, "solver": "cadical195", "subsets": 5119, "mode": "hyperedge"}
+{"n": 54, "r": 3, "status": "UNSAT", "seconds": 1.034, "witness": null, "clauses": 13578, "solver": "cadical195", "mode": "dp"}
+{"n": 54, "r": 3, "status": "UNSAT", "seconds": 0.714, "witness": null, "clauses": 17364, "solver": "cadical195", "subsets": 5717, "mode": "hyperedge"}
+{"n": 55, "r": 3, "status": "UNSAT", "seconds": 1.37, "witness": null, "clauses": 14077, "solver": "cadical195", "mode": "dp"}
+{"n": 55, "r": 3, "status": "UNSAT", "seconds": 0.833, "witness": null, "clauses": 19348, "solver": "cadical195", "subsets": 6377, "mode": "hyperedge"}
+{"n": 56, "r": 3, "status": "UNSAT", "seconds": 1.127, "witness": null, "clauses": 14585, "solver": "cadical195", "mode": "dp"}
+{"n": 56, "r": 3, "status": "UNSAT", "seconds": 0.988, "witness": null, "clauses": 21542, "solver": "cadical195", "subsets": 7107, "mode": "hyperedge"}
+{"n": 57, "r": 3, "status": "UNSAT", "seconds": 1.343, "witness": null, "clauses": 15102, "solver": "cadical195", "mode": "dp"}
+{"n": 57, "r": 3, "status": "UNSAT", "seconds": 1.185, "witness": null, "clauses": 23973, "solver": "cadical195", "subsets": 7916, "mode": "hyperedge"}
+{"n": 58, "r": 3, "status": "UNSAT", "seconds": 1.222, "witness": null, "clauses": 15628, "solver": "cadical195", "mode": "dp"}
+{"n": 58, "r": 3, "status": "UNSAT", "seconds": 0.868, "witness": null, "clauses": 26650, "solver": "cadical195", "subsets": 8807, "mode": "hyperedge"}
+{"n": 59, "r": 3, "status": "UNSAT", "seconds": 1.405, "witness": null, "clauses": 16163, "solver": "cadical195", "mode": "dp"}
+{"n": 59, "r": 3, "status": "UNSAT", "seconds": 1.219, "witness": null, "clauses": 29606, "solver": "cadical195", "subsets": 9791, "mode": "hyperedge"}
+{"n": 60, "r": 3, "status": "UNSAT", "seconds": 1.293, "witness": null, "clauses": 16707, "solver": "cadical195", "mode": "dp"}
+{"n": 60, "r": 3, "status": "UNSAT", "seconds": 1.214, "witness": null, "clauses": 32874, "solver": "cadical195", "subsets": 10879, "mode": "hyperedge"}
+{"n": 61, "r": 3, "status": "UNSAT", "seconds": 1.475, "witness": null, "clauses": 17260, "solver": "cadical195", "mode": "dp"}
+{"n": 61, "r": 3, "status": "UNSAT", "seconds": 1.504, "witness": null, "clauses": 36466, "solver": "cadical195", "subsets": 12075, "mode": "hyperedge"}
+{"n": 62, "r": 3, "status": "UNSAT", "seconds": 1.303, "witness": null, "clauses": 17822, "solver": "cadical195", "mode": "dp"}
+{"n": 62, "r": 3, "status": "UNSAT", "seconds": 1.514, "witness": null, "clauses": 40424, "solver": "cadical195", "subsets": 13393, "mode": "hyperedge"}
+{"n": 63, "r": 3, "status": "UNSAT", "seconds": 1.611, "witness": null, "clauses": 18393, "solver": "cadical195", "mode": "dp"}
+{"n": 63, "r": 3, "status": "UNSAT", "seconds": 1.983, "witness": null, "clauses": 44790, "solver": "cadical195", "subsets": 14847, "mode": "hyperedge"}
+{"n": 64, "r": 3, "status": "UNSAT", "seconds": 1.883, "witness": null, "clauses": 18973, "solver": "cadical195", "mode": "dp"}
+{"n": 64, "r": 3, "status": "UNSAT", "seconds": 1.831, "witness": null, "clauses": 49582, "solver": "cadical195", "subsets": 16443, "mode": "hyperedge"}
+{"n": 65, "r": 3, "status": "UNSAT", "seconds": 2.231, "witness": null, "clauses": 19562, "solver": "cadical195", "mode": "dp"}
+{"n": 65, "r": 3, "status": "UNSAT", "seconds": 2.095, "witness": null, "clauses": 54854, "solver": "cadical195", "subsets": 18199, "mode": "hyperedge"}
